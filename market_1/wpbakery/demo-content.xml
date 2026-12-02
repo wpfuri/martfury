@@ -6582,7 +6582,7 @@
 		<link>http://localhost/martfury/market1/?attachment_id=157</link>
 		<pubDate>Tue, 28 Nov 2017 09:41:37 +0000</pubDate>
 		<dc:creator><![CDATA[tuan]]></dc:creator>
-		<guid isPermaLink="false">https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/1a.jpg</guid>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/1a.jpg</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -6598,7 +6598,7 @@
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/1a.jpg]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/1a.jpg]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2017/09/1a.jpg]]></wp:meta_value>
@@ -6621,7 +6621,7 @@
 		<link>http://localhost/martfury/market1/?attachment_id=162</link>
 		<pubDate>Tue, 28 Nov 2017 09:47:34 +0000</pubDate>
 		<dc:creator><![CDATA[tuan]]></dc:creator>
-		<guid isPermaLink="false">https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/17a.jpg</guid>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/17a.jpg</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -6637,7 +6637,7 @@
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/17a.jpg]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/17a.jpg]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2013/06/17a.jpg]]></wp:meta_value>
@@ -6660,7 +6660,7 @@
 		<link>http://localhost/martfury/market1/?attachment_id=189</link>
 		<pubDate>Tue, 28 Nov 2017 09:59:35 +0000</pubDate>
 		<dc:creator><![CDATA[tuan]]></dc:creator>
-		<guid isPermaLink="false">https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/6a.jpg</guid>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/6a.jpg</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -6676,7 +6676,7 @@
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/6a.jpg]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/6a.jpg]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2013/06/6a.jpg]]></wp:meta_value>
@@ -6699,7 +6699,7 @@
 		<link>http://localhost/martfury/market1/?attachment_id=199</link>
 		<pubDate>Tue, 28 Nov 2017 10:07:22 +0000</pubDate>
 		<dc:creator><![CDATA[tuan]]></dc:creator>
-		<guid isPermaLink="false">https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/8a.jpg</guid>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/8a.jpg</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -6715,7 +6715,7 @@
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/8a.jpg]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/8a.jpg]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2013/06/8a.jpg]]></wp:meta_value>
@@ -6738,7 +6738,7 @@
 		<link>http://localhost/martfury/market1/?attachment_id=210</link>
 		<pubDate>Tue, 28 Nov 2017 10:15:07 +0000</pubDate>
 		<dc:creator><![CDATA[tuan]]></dc:creator>
-		<guid isPermaLink="false">https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/11a.jpg</guid>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/11a.jpg</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -6754,7 +6754,7 @@
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/11a.jpg]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/11a.jpg]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2013/06/11a.jpg]]></wp:meta_value>
@@ -6777,7 +6777,7 @@
 		<link>http://localhost/martfury/market1/icon-box-1/</link>
 		<pubDate>Wed, 29 Nov 2017 08:05:45 +0000</pubDate>
 		<dc:creator><![CDATA[tuan]]></dc:creator>
-		<guid isPermaLink="false">https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/icon-box.png</guid>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/icon-box.png</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -6793,7 +6793,7 @@
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/icon-box-1.png]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/icon-box-1.png]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2017/11/icon-box-1.png]]></wp:meta_value>
@@ -6824,7 +6824,7 @@
 		<link>http://localhost/martfury/market1/process-1/</link>
 		<pubDate>Wed, 29 Nov 2017 08:07:34 +0000</pubDate>
 		<dc:creator><![CDATA[tuan]]></dc:creator>
-		<guid isPermaLink="false">https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/process.png</guid>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/process.png</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -6840,7 +6840,7 @@
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/process-1.png]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/process-1.png]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2017/11/process-1.png]]></wp:meta_value>
@@ -6871,7 +6871,7 @@
 		<link>http://localhost/martfury/market1/vender2/</link>
 		<pubDate>Wed, 29 Nov 2017 08:08:27 +0000</pubDate>
 		<dc:creator><![CDATA[tuan]]></dc:creator>
-		<guid isPermaLink="false">https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/vender2.png</guid>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/vender2.png</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -6887,7 +6887,7 @@
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/vender2.png]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/vender2.png]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2017/11/vender2.png]]></wp:meta_value>
@@ -6918,7 +6918,7 @@
 		<link>http://localhost/martfury/market1/vender1/</link>
 		<pubDate>Wed, 29 Nov 2017 08:09:27 +0000</pubDate>
 		<dc:creator><![CDATA[tuan]]></dc:creator>
-		<guid isPermaLink="false">https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/vender1.jpg</guid>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/vender1.jpg</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -6934,7 +6934,7 @@
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/vender1.jpg]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/vender1.jpg]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2017/11/vender1.jpg]]></wp:meta_value>
@@ -6965,7 +6965,7 @@
 		<link>http://localhost/martfury/market1/about-us/team-1/</link>
 		<pubDate>Wed, 29 Nov 2017 08:18:44 +0000</pubDate>
 		<dc:creator><![CDATA[tuan]]></dc:creator>
-		<guid isPermaLink="false">https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/team.jpg</guid>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/team.jpg</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -6981,7 +6981,7 @@
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/team-1.jpg]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/team-1.jpg]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2017/11/team-1.jpg]]></wp:meta_value>
@@ -7004,7 +7004,7 @@
 		<link>http://localhost/martfury/market1/about-us/partner-1/</link>
 		<pubDate>Wed, 29 Nov 2017 08:22:21 +0000</pubDate>
 		<dc:creator><![CDATA[tuan]]></dc:creator>
-		<guid isPermaLink="false">https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/partner.png</guid>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/partner.png</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -7020,7 +7020,7 @@
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/partner-1.png]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/partner-1.png]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2017/11/partner-1.png]]></wp:meta_value>
@@ -7043,7 +7043,7 @@
 		<link>http://localhost/martfury/market1/about-us/partner-2/</link>
 		<pubDate>Wed, 29 Nov 2017 08:22:22 +0000</pubDate>
 		<dc:creator><![CDATA[tuan]]></dc:creator>
-		<guid isPermaLink="false">https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/partner-2.png</guid>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/partner-2.png</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -7059,7 +7059,7 @@
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/partner-2.png]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/partner-2.png]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2017/11/partner-2.png]]></wp:meta_value>
@@ -7082,7 +7082,7 @@
 		<link>http://localhost/martfury/market1/about-us/partner-3/</link>
 		<pubDate>Wed, 29 Nov 2017 08:22:22 +0000</pubDate>
 		<dc:creator><![CDATA[tuan]]></dc:creator>
-		<guid isPermaLink="false">https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/partner-3.png</guid>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/partner-3.png</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -7098,7 +7098,7 @@
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/partner-3.png]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/partner-3.png]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2017/11/partner-3.png]]></wp:meta_value>
@@ -7121,7 +7121,7 @@
 		<link>http://localhost/martfury/market1/about-us/partner-4/</link>
 		<pubDate>Wed, 29 Nov 2017 08:22:23 +0000</pubDate>
 		<dc:creator><![CDATA[tuan]]></dc:creator>
-		<guid isPermaLink="false">https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/partner-4.png</guid>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/partner-4.png</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -7137,7 +7137,7 @@
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/partner-4.png]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/partner-4.png]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2017/11/partner-4.png]]></wp:meta_value>
@@ -7160,7 +7160,7 @@
 		<link>http://localhost/martfury/market1/about-us/partner-5/</link>
 		<pubDate>Wed, 29 Nov 2017 08:22:24 +0000</pubDate>
 		<dc:creator><![CDATA[tuan]]></dc:creator>
-		<guid isPermaLink="false">https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/partner-5.png</guid>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/partner-5.png</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -7176,7 +7176,7 @@
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/partner-5.png]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/partner-5.png]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2017/11/partner-5.png]]></wp:meta_value>
@@ -7199,7 +7199,7 @@
 		<link>http://localhost/martfury/market1/coming-soon/coming-soon-2/</link>
 		<pubDate>Wed, 29 Nov 2017 08:27:03 +0000</pubDate>
 		<dc:creator><![CDATA[tuan]]></dc:creator>
-		<guid isPermaLink="false">https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/coming-soon.jpg</guid>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/coming-soon.jpg</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -7215,7 +7215,7 @@
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/coming-soon.jpg]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/coming-soon.jpg]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2017/11/coming-soon.jpg]]></wp:meta_value>
@@ -7238,7 +7238,7 @@
 		<link>http://localhost/martfury/market1/contact/mr-maker-map/</link>
 		<pubDate>Wed, 29 Nov 2017 08:29:31 +0000</pubDate>
 		<dc:creator><![CDATA[tuan]]></dc:creator>
-		<guid isPermaLink="false">https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/mr-maker-map.png</guid>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/mr-maker-map.png</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -7254,7 +7254,7 @@
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/mr-maker-map.png]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/mr-maker-map.png]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2017/11/mr-maker-map.png]]></wp:meta_value>
@@ -7277,7 +7277,7 @@
 		<link>http://localhost/martfury/market1/home/b2/</link>
 		<pubDate>Fri, 15 Dec 2017 09:46:12 +0000</pubDate>
 		<dc:creator><![CDATA[tuan]]></dc:creator>
-		<guid isPermaLink="false">https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/b2.jpg</guid>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/b2.jpg</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -7293,7 +7293,7 @@
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/b2.jpg]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/b2.jpg]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2017/11/b2.jpg]]></wp:meta_value>
@@ -7312,7 +7312,7 @@
 		<link>http://localhost/martfury/market1/home/b3/</link>
 		<pubDate>Fri, 15 Dec 2017 09:46:14 +0000</pubDate>
 		<dc:creator><![CDATA[tuan]]></dc:creator>
-		<guid isPermaLink="false">https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/b3.jpg</guid>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/b3.jpg</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -7328,7 +7328,7 @@
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/b3.jpg]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/b3.jpg]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2017/11/b3.jpg]]></wp:meta_value>
@@ -7347,7 +7347,7 @@
 		<link>http://localhost/martfury/market1/home/c1/</link>
 		<pubDate>Fri, 15 Dec 2017 09:54:09 +0000</pubDate>
 		<dc:creator><![CDATA[tuan]]></dc:creator>
-		<guid isPermaLink="false">https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/c1.jpg</guid>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/c1.jpg</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -7363,7 +7363,7 @@
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/c1.jpg]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/c1.jpg]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2017/11/c1.jpg]]></wp:meta_value>
@@ -7382,7 +7382,7 @@
 		<link>http://localhost/martfury/market1/home/c2/</link>
 		<pubDate>Fri, 15 Dec 2017 09:54:11 +0000</pubDate>
 		<dc:creator><![CDATA[tuan]]></dc:creator>
-		<guid isPermaLink="false">https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/c2.jpg</guid>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/c2.jpg</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -7398,7 +7398,7 @@
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/c2.jpg]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/c2.jpg]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2017/11/c2.jpg]]></wp:meta_value>
@@ -7417,7 +7417,7 @@
 		<link>http://localhost/martfury/market1/p1/</link>
 		<pubDate>Fri, 15 Dec 2017 10:21:43 +0000</pubDate>
 		<dc:creator><![CDATA[tuan]]></dc:creator>
-		<guid isPermaLink="false">https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/p1.jpg</guid>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/p1.jpg</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -7433,7 +7433,7 @@
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/p1.jpg]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/p1.jpg]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2017/12/p1.jpg]]></wp:meta_value>
@@ -7460,7 +7460,7 @@
 		<link>http://localhost/martfury/market1/2017/12/17/harman-kadon-onyx-studio-mini-reviews-experiences/b10/</link>
 		<pubDate>Mon, 18 Dec 2017 08:20:50 +0000</pubDate>
 		<dc:creator><![CDATA[tuan]]></dc:creator>
-		<guid isPermaLink="false">https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/b10.jpg</guid>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/b10.jpg</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -7476,7 +7476,7 @@
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/b10.jpg]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/b10.jpg]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2013/12/b10.jpg]]></wp:meta_value>
@@ -7495,7 +7495,7 @@
 		<link>http://localhost/martfury/market1/2017/12/17/harman-kadon-onyx-studio-mini-reviews-experiences/b12/</link>
 		<pubDate>Mon, 18 Dec 2017 08:29:59 +0000</pubDate>
 		<dc:creator><![CDATA[tuan]]></dc:creator>
-		<guid isPermaLink="false">https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/b12.jpg</guid>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/b12.jpg</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -7511,7 +7511,7 @@
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/b12.jpg]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/b12.jpg]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2013/12/b12.jpg]]></wp:meta_value>
@@ -7530,7 +7530,7 @@
 		<link>http://localhost/martfury/market1/2017/12/17/harman-kadon-onyx-studio-mini-reviews-experiences/b1-4/</link>
 		<pubDate>Mon, 18 Dec 2017 08:52:12 +0000</pubDate>
 		<dc:creator><![CDATA[tuan]]></dc:creator>
-		<guid isPermaLink="false">https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/b1.jpg</guid>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/b1.jpg</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -7546,7 +7546,7 @@
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/b1.jpg]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/b1.jpg]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2013/12/b1.jpg]]></wp:meta_value>
@@ -7565,7 +7565,7 @@
 		<link>http://localhost/martfury/market1/2017/12/17/harman-kadon-onyx-studio-mini-reviews-experiences/b18/</link>
 		<pubDate>Mon, 18 Dec 2017 09:34:32 +0000</pubDate>
 		<dc:creator><![CDATA[tuan]]></dc:creator>
-		<guid isPermaLink="false">https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/b18.jpg</guid>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/b18.jpg</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -7581,7 +7581,7 @@
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/b18.jpg]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/b18.jpg]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2017/12/b18.jpg]]></wp:meta_value>
@@ -7600,7 +7600,7 @@
 		<link>http://localhost/martfury/market1/about-us/a1/</link>
 		<pubDate>Mon, 18 Dec 2017 09:47:38 +0000</pubDate>
 		<dc:creator><![CDATA[tuan]]></dc:creator>
-		<guid isPermaLink="false">https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/a1.jpg</guid>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/a1.jpg</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -7616,7 +7616,7 @@
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/a1.jpg]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/a1.jpg]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2017/12/a1.jpg]]></wp:meta_value>
@@ -7635,7 +7635,7 @@
 		<link>http://localhost/martfury/market1/about-us/a2-2/</link>
 		<pubDate>Mon, 18 Dec 2017 09:50:43 +0000</pubDate>
 		<dc:creator><![CDATA[tuan]]></dc:creator>
-		<guid isPermaLink="false">https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/a2.jpg</guid>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/a2.jpg</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -7651,7 +7651,7 @@
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/a2.jpg]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/a2.jpg]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2017/12/a2.jpg]]></wp:meta_value>
@@ -7670,7 +7670,7 @@
 		<link>http://localhost/martfury/market1/b20/</link>
 		<pubDate>Tue, 19 Dec 2017 04:29:50 +0000</pubDate>
 		<dc:creator><![CDATA[tuan]]></dc:creator>
-		<guid isPermaLink="false">https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/b20.jpg</guid>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/b20.jpg</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -7686,7 +7686,7 @@
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/b20.jpg]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/b20.jpg]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2017/12/b20.jpg]]></wp:meta_value>
@@ -7713,7 +7713,7 @@
 		<link>http://localhost/martfury/market1/banner3/</link>
 		<pubDate>Tue, 19 Dec 2017 09:59:03 +0000</pubDate>
 		<dc:creator><![CDATA[tuan]]></dc:creator>
-		<guid isPermaLink="false">https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/banner3.jpg</guid>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/banner3.jpg</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -7729,7 +7729,7 @@
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/banner3.jpg]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/banner3.jpg]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2017/12/banner3.jpg]]></wp:meta_value>
@@ -7756,7 +7756,7 @@
 		<link>http://localhost/martfury/market1/banner4/</link>
 		<pubDate>Tue, 19 Dec 2017 09:59:05 +0000</pubDate>
 		<dc:creator><![CDATA[tuan]]></dc:creator>
-		<guid isPermaLink="false">https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/banner4.jpg</guid>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/banner4.jpg</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -7772,7 +7772,7 @@
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/banner4.jpg]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/banner4.jpg]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2017/12/banner4.jpg]]></wp:meta_value>
@@ -8057,7 +8057,7 @@
 		<link>http://localhost/martfury/market1/b1-5/</link>
 		<pubDate>Tue, 26 Dec 2017 07:23:27 +0000</pubDate>
 		<dc:creator><![CDATA[tuan]]></dc:creator>
-		<guid isPermaLink="false">https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/b1-2.jpg</guid>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/b1-2.jpg</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -8073,7 +8073,7 @@
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/b1-2.jpg]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/b1-2.jpg]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2017/12/b1-2.jpg]]></wp:meta_value>
@@ -8100,7 +8100,7 @@
 		<link>http://localhost/martfury/market1/b2-6/</link>
 		<pubDate>Tue, 26 Dec 2017 07:23:28 +0000</pubDate>
 		<dc:creator><![CDATA[tuan]]></dc:creator>
-		<guid isPermaLink="false">https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/b2-3.jpg</guid>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/b2-3.jpg</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -8116,7 +8116,7 @@
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/b2-3.jpg]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/b2-3.jpg]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2017/12/b2-3.jpg]]></wp:meta_value>
@@ -8143,7 +8143,7 @@
 		<link>http://localhost/martfury/market1/b3-6/</link>
 		<pubDate>Tue, 26 Dec 2017 07:23:29 +0000</pubDate>
 		<dc:creator><![CDATA[tuan]]></dc:creator>
-		<guid isPermaLink="false">https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/b3-2.jpg</guid>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/b3-2.jpg</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -8159,7 +8159,7 @@
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/b3-2.jpg]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/b3-2.jpg]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2017/12/b3-2.jpg]]></wp:meta_value>
@@ -8186,7 +8186,7 @@
 		<link>http://localhost/martfury/market1/woocommerce-placeholder/</link>
 		<pubDate>Wed, 24 Jun 2020 08:21:14 +0000</pubDate>
 		<dc:creator><![CDATA[tuan]]></dc:creator>
-		<guid isPermaLink="false">https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/woocommerce-placeholder.png</guid>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/woocommerce-placeholder.png</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -8202,7 +8202,7 @@
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/woocommerce-placeholder.png]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/woocommerce-placeholder.png]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[woocommerce-placeholder.png]]></wp:meta_value>
@@ -8500,7 +8500,7 @@
 		<link>http://localhost/martfury/market1/woocommerce-placeholder-2/</link>
 		<pubDate>Mon, 15 Jun 2020 03:44:31 +0000</pubDate>
 		<dc:creator><![CDATA[tuan]]></dc:creator>
-		<guid isPermaLink="false">https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/woocommerce-placeholder.png</guid>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/woocommerce-placeholder.png</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -8516,7 +8516,7 @@
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/woocommerce-placeholder.png]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/woocommerce-placeholder.png]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2020/06/woocommerce-placeholder.png]]></wp:meta_value>
@@ -8572,7 +8572,7 @@
 		<link>http://localhost/martfury/market1/pr-2/</link>
 		<pubDate>Fri, 12 Jun 2020 03:27:55 +0000</pubDate>
 		<dc:creator><![CDATA[tuan]]></dc:creator>
-		<guid isPermaLink="false">https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/pr.jpg</guid>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/pr.jpg</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -8588,7 +8588,7 @@
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/pr.jpg]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/pr.jpg]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2020/06/pr.jpg]]></wp:meta_value>
@@ -8607,7 +8607,7 @@
 		<link>http://localhost/martfury/market1/home/bn1/</link>
 		<pubDate>Fri, 12 Jun 2020 10:20:08 +0000</pubDate>
 		<dc:creator><![CDATA[tuan]]></dc:creator>
-		<guid isPermaLink="false">https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/bn1.jpg</guid>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/bn1.jpg</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -8623,7 +8623,7 @@
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/bn1.jpg]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/bn1.jpg]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2020/06/bn1.jpg]]></wp:meta_value>
@@ -8638,7 +8638,7 @@
 		<link>http://localhost/martfury/market1/home/bn2/</link>
 		<pubDate>Fri, 12 Jun 2020 10:20:09 +0000</pubDate>
 		<dc:creator><![CDATA[tuan]]></dc:creator>
-		<guid isPermaLink="false">https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/bn2.jpg</guid>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/bn2.jpg</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -8654,7 +8654,7 @@
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/bn2.jpg]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/bn2.jpg]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2020/06/bn2.jpg]]></wp:meta_value>
@@ -8669,7 +8669,7 @@
 		<link>http://localhost/martfury/market1/home/bn3/</link>
 		<pubDate>Fri, 12 Jun 2020 10:20:10 +0000</pubDate>
 		<dc:creator><![CDATA[tuan]]></dc:creator>
-		<guid isPermaLink="false">https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/bn3.jpg</guid>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/bn3.jpg</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -8685,7 +8685,7 @@
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/bn3.jpg]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/bn3.jpg]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2020/06/bn3.jpg]]></wp:meta_value>
@@ -8700,7 +8700,7 @@
 		<link>http://localhost/martfury/market1/nl/</link>
 		<pubDate>Mon, 15 Jun 2020 03:46:35 +0000</pubDate>
 		<dc:creator><![CDATA[tuan]]></dc:creator>
-		<guid isPermaLink="false">https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/nl.jpg</guid>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/nl.jpg</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -8716,7 +8716,7 @@
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/nl.jpg]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/nl.jpg]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2020/06/nl.jpg]]></wp:meta_value>
@@ -8735,7 +8735,7 @@
 		<link>http://localhost/martfury/market1/nl-1/</link>
 		<pubDate>Wed, 24 Jun 2020 08:23:26 +0000</pubDate>
 		<dc:creator><![CDATA[tuan]]></dc:creator>
-		<guid isPermaLink="false">https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/nl-1.jpg</guid>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/nl-1.jpg</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -8751,7 +8751,7 @@
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/nl-1.jpg]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/nl-1.jpg]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2020/06/nl-1.jpg]]></wp:meta_value>
@@ -8766,7 +8766,7 @@
 		<link>http://localhost/martfury/market1/pr-1/</link>
 		<pubDate>Wed, 24 Jun 2020 08:23:28 +0000</pubDate>
 		<dc:creator><![CDATA[tuan]]></dc:creator>
-		<guid isPermaLink="false">https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/pr-1.jpg</guid>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/pr-1.jpg</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -8782,7 +8782,7 @@
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/pr-1.jpg]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/pr-1.jpg]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[2020/06/pr-1.jpg]]></wp:meta_value>
@@ -8797,7 +8797,7 @@
 		<link>http://localhost/martfury/market1/s3-1-jpg/</link>
 		<pubDate>Wed, 24 Jun 2020 08:23:35 +0000</pubDate>
 		<dc:creator><![CDATA[tuan]]></dc:creator>
-		<guid isPermaLink="false">https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/s3-1.jpg</guid>
+		<guid isPermaLink="false">https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/s3-1.jpg</guid>
 		<description></description>
 		<content:encoded><![CDATA[]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -8813,7 +8813,7 @@
 		<wp:post_type><![CDATA[attachment]]></wp:post_type>
 		<wp:post_password><![CDATA[]]></wp:post_password>
 		<wp:is_sticky>0</wp:is_sticky>
-						<wp:attachment_url><![CDATA[https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/s3-1.jpg]]></wp:attachment_url>
+						<wp:attachment_url><![CDATA[https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/s3-1.jpg]]></wp:attachment_url>
 											<wp:postmeta>
 		<wp:meta_key><![CDATA[_wp_attached_file]]></wp:meta_key>
 		<wp:meta_value><![CDATA[revslider/home_market_mobile_v1/s3-1.jpg]]></wp:meta_value>
@@ -16536,7 +16536,7 @@ As a new WordPress user, you should go to <a href="http://demo2.drfuri.com/martf
 		<guid isPermaLink="false">http://wpthemetestdata.wordpress.com/?p=568</guid>
 		<description></description>
 		<content:encoded><![CDATA[[vc_row][vc_column width="1/12"][/vc_column][vc_column width="10/12"][vc_custom_heading text="On the off chance that you have an escalated stop, mull over a short
-taking a gander at outing. This especially is shrewd in urban areas with brilliant open transportation decisions." font_container="tag:h3|font_size:24|text_align:left" use_theme_fonts="yes" el_class="semibold" css=".vc_custom_1517559466682{margin-top: 0px !important;margin-bottom: 0px !important;}"][martfury_empty_space height="50"][vc_column_text]<img class="alignleft wp-image-1878 size-full" style="margin-bottom: 20px; margin-right: 30px;" src="https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/b10.jpg" alt="" width="170" height="170" />Today most people get on average 4 to 6 hours of exercise every day, and make sure that everything they put in their mouths is not filled with sugars or preservatives, but they pay no attention to their mental health, no vacations, not even the occasional long weekend. All of this for hopes of one day getting that big promotion.This response is important for our ability to learn from mistakes, but it also gives rise to self-criticism, because it is part of the threat-protection system. In other words, what keeps us safe can go too far, and keep us too safe. In fact, it can trigger self-censoring. Coven try is a city with a thousand years of history that has plenty to offer the visiting tourist. Located in the heart of Warwickshire. One morning, when Gregor Samsa woke from troubled dreams, he found himself transformed in his bed into a horrible vermin. He lay on his armour-like back, and if he lifted his head a little he could see his brown belly, slightly domed and divided by arches into stiff sections.
+taking a gander at outing. This especially is shrewd in urban areas with brilliant open transportation decisions." font_container="tag:h3|font_size:24|text_align:left" use_theme_fonts="yes" el_class="semibold" css=".vc_custom_1517559466682{margin-top: 0px !important;margin-bottom: 0px !important;}"][martfury_empty_space height="50"][vc_column_text]<img class="alignleft wp-image-1878 size-full" style="margin-bottom: 20px; margin-right: 30px;" src="https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/b10.jpg" alt="" width="170" height="170" />Today most people get on average 4 to 6 hours of exercise every day, and make sure that everything they put in their mouths is not filled with sugars or preservatives, but they pay no attention to their mental health, no vacations, not even the occasional long weekend. All of this for hopes of one day getting that big promotion.This response is important for our ability to learn from mistakes, but it also gives rise to self-criticism, because it is part of the threat-protection system. In other words, what keeps us safe can go too far, and keep us too safe. In fact, it can trigger self-censoring. Coven try is a city with a thousand years of history that has plenty to offer the visiting tourist. Located in the heart of Warwickshire. One morning, when Gregor Samsa woke from troubled dreams, he found himself transformed in his bed into a horrible vermin. He lay on his armour-like back, and if he lifted his head a little he could see his brown belly, slightly domed and divided by arches into stiff sections.
 
 The bedding was hardly able to cover it and seemed ready to slide off any moment. His many legs, pitifully thin compared with the size of the rest of him, waved about helplessly as he looked.[/vc_column_text][martfury_empty_space height="50"][vc_column_text]
 <blockquote>“When you think ‘I know’ and ‘it is,’ you have the illusion of knowing, the illusion of certainty, and then you’re mindless” <cite>Jelly Cristiana</cite></blockquote>
@@ -16790,7 +16790,7 @@ The bedding was hardly able to cover it and seemed ready to slide off any moment
 		<guid isPermaLink="false">http://wpthemetestdata.wordpress.com/?p=555</guid>
 		<description></description>
 		<content:encoded><![CDATA[[vc_row][vc_column width="1/12"][/vc_column][vc_column width="10/12"][vc_custom_heading text="On the off chance that you have an escalated stop, mull over a short
-taking a gander at outing. This especially is shrewd in urban areas with brilliant open transportation decisions." font_container="tag:h3|font_size:24|text_align:left" use_theme_fonts="yes" el_class="semibold" css=".vc_custom_1517559466682{margin-top: 0px !important;margin-bottom: 0px !important;}"][martfury_empty_space height="50"][vc_column_text]<img class="alignleft wp-image-1878 size-full" style="margin-bottom: 20px; margin-right: 30px;" src="https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/b10.jpg" alt="" width="170" height="170" />Today most people get on average 4 to 6 hours of exercise every day, and make sure that everything they put in their mouths is not filled with sugars or preservatives, but they pay no attention to their mental health, no vacations, not even the occasional long weekend. All of this for hopes of one day getting that big promotion.This response is important for our ability to learn from mistakes, but it also gives rise to self-criticism, because it is part of the threat-protection system. In other words, what keeps us safe can go too far, and keep us too safe. In fact, it can trigger self-censoring. Coven try is a city with a thousand years of history that has plenty to offer the visiting tourist. Located in the heart of Warwickshire. One morning, when Gregor Samsa woke from troubled dreams, he found himself transformed in his bed into a horrible vermin. He lay on his armour-like back, and if he lifted his head a little he could see his brown belly, slightly domed and divided by arches into stiff sections.
+taking a gander at outing. This especially is shrewd in urban areas with brilliant open transportation decisions." font_container="tag:h3|font_size:24|text_align:left" use_theme_fonts="yes" el_class="semibold" css=".vc_custom_1517559466682{margin-top: 0px !important;margin-bottom: 0px !important;}"][martfury_empty_space height="50"][vc_column_text]<img class="alignleft wp-image-1878 size-full" style="margin-bottom: 20px; margin-right: 30px;" src="https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/b10.jpg" alt="" width="170" height="170" />Today most people get on average 4 to 6 hours of exercise every day, and make sure that everything they put in their mouths is not filled with sugars or preservatives, but they pay no attention to their mental health, no vacations, not even the occasional long weekend. All of this for hopes of one day getting that big promotion.This response is important for our ability to learn from mistakes, but it also gives rise to self-criticism, because it is part of the threat-protection system. In other words, what keeps us safe can go too far, and keep us too safe. In fact, it can trigger self-censoring. Coven try is a city with a thousand years of history that has plenty to offer the visiting tourist. Located in the heart of Warwickshire. One morning, when Gregor Samsa woke from troubled dreams, he found himself transformed in his bed into a horrible vermin. He lay on his armour-like back, and if he lifted his head a little he could see his brown belly, slightly domed and divided by arches into stiff sections.
 
 The bedding was hardly able to cover it and seemed ready to slide off any moment. His many legs, pitifully thin compared with the size of the rest of him, waved about helplessly as he looked.[/vc_column_text][martfury_empty_space height="50"][vc_column_text]
 <blockquote>“When you think ‘I know’ and ‘it is,’ you have the illusion of knowing, the illusion of certainty, and then you’re mindless” <cite>Jelly Cristiana</cite></blockquote>
@@ -17008,7 +17008,7 @@ The bedding was hardly able to cover it and seemed ready to slide off any moment
 		<guid isPermaLink="false">http://wpthemetestdata.wordpress.com/?p=565</guid>
 		<description></description>
 		<content:encoded><![CDATA[[vc_row][vc_column width="1/12"][/vc_column][vc_column width="10/12"][vc_custom_heading text="On the off chance that you have an escalated stop, mull over a short
-taking a gander at outing. This especially is shrewd in urban areas with brilliant open transportation decisions." font_container="tag:h3|font_size:24|text_align:left" use_theme_fonts="yes" el_class="semibold" css=".vc_custom_1517559466682{margin-top: 0px !important;margin-bottom: 0px !important;}"][martfury_empty_space height="50"][vc_column_text]<img class="alignleft wp-image-1878 size-full" style="margin-bottom: 20px; margin-right: 30px;" src="https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/b10.jpg" alt="" width="170" height="170" />Today most people get on average 4 to 6 hours of exercise every day, and make sure that everything they put in their mouths is not filled with sugars or preservatives, but they pay no attention to their mental health, no vacations, not even the occasional long weekend. All of this for hopes of one day getting that big promotion.This response is important for our ability to learn from mistakes, but it also gives rise to self-criticism, because it is part of the threat-protection system. In other words, what keeps us safe can go too far, and keep us too safe. In fact, it can trigger self-censoring. Coven try is a city with a thousand years of history that has plenty to offer the visiting tourist. Located in the heart of Warwickshire. One morning, when Gregor Samsa woke from troubled dreams, he found himself transformed in his bed into a horrible vermin. He lay on his armour-like back, and if he lifted his head a little he could see his brown belly, slightly domed and divided by arches into stiff sections.
+taking a gander at outing. This especially is shrewd in urban areas with brilliant open transportation decisions." font_container="tag:h3|font_size:24|text_align:left" use_theme_fonts="yes" el_class="semibold" css=".vc_custom_1517559466682{margin-top: 0px !important;margin-bottom: 0px !important;}"][martfury_empty_space height="50"][vc_column_text]<img class="alignleft wp-image-1878 size-full" style="margin-bottom: 20px; margin-right: 30px;" src="https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/b10.jpg" alt="" width="170" height="170" />Today most people get on average 4 to 6 hours of exercise every day, and make sure that everything they put in their mouths is not filled with sugars or preservatives, but they pay no attention to their mental health, no vacations, not even the occasional long weekend. All of this for hopes of one day getting that big promotion.This response is important for our ability to learn from mistakes, but it also gives rise to self-criticism, because it is part of the threat-protection system. In other words, what keeps us safe can go too far, and keep us too safe. In fact, it can trigger self-censoring. Coven try is a city with a thousand years of history that has plenty to offer the visiting tourist. Located in the heart of Warwickshire. One morning, when Gregor Samsa woke from troubled dreams, he found himself transformed in his bed into a horrible vermin. He lay on his armour-like back, and if he lifted his head a little he could see his brown belly, slightly domed and divided by arches into stiff sections.
 
 The bedding was hardly able to cover it and seemed ready to slide off any moment. His many legs, pitifully thin compared with the size of the rest of him, waved about helplessly as he looked.[/vc_column_text][martfury_empty_space height="50"][vc_column_text]
 <blockquote>“When you think ‘I know’ and ‘it is,’ you have the illusion of knowing, the illusion of certainty, and then you’re mindless” <cite>Jelly Cristiana</cite></blockquote>
@@ -17136,7 +17136,7 @@ The bedding was hardly able to cover it and seemed ready to slide off any moment
 		<guid isPermaLink="false">http://wpthemetestdata.wordpress.com/?p=575</guid>
 		<description></description>
 		<content:encoded><![CDATA[[vc_row][vc_column width="1/12"][/vc_column][vc_column width="10/12"][vc_custom_heading text="On the off chance that you have an escalated stop, mull over a short
-taking a gander at outing. This especially is shrewd in urban areas with brilliant open transportation decisions." font_container="tag:h3|font_size:24|text_align:left" use_theme_fonts="yes" el_class="semibold" css=".vc_custom_1517559466682{margin-top: 0px !important;margin-bottom: 0px !important;}"][martfury_empty_space height="50"][vc_column_text]<img class="alignleft wp-image-1878 size-full" style="margin-bottom: 20px; margin-right: 30px;" src="https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/b10.jpg" alt="" width="170" height="170" />Today most people get on average 4 to 6 hours of exercise every day, and make sure that everything they put in their mouths is not filled with sugars or preservatives, but they pay no attention to their mental health, no vacations, not even the occasional long weekend. All of this for hopes of one day getting that big promotion.This response is important for our ability to learn from mistakes, but it also gives rise to self-criticism, because it is part of the threat-protection system. In other words, what keeps us safe can go too far, and keep us too safe. In fact, it can trigger self-censoring. Coven try is a city with a thousand years of history that has plenty to offer the visiting tourist. Located in the heart of Warwickshire. One morning, when Gregor Samsa woke from troubled dreams, he found himself transformed in his bed into a horrible vermin. He lay on his armour-like back, and if he lifted his head a little he could see his brown belly, slightly domed and divided by arches into stiff sections.
+taking a gander at outing. This especially is shrewd in urban areas with brilliant open transportation decisions." font_container="tag:h3|font_size:24|text_align:left" use_theme_fonts="yes" el_class="semibold" css=".vc_custom_1517559466682{margin-top: 0px !important;margin-bottom: 0px !important;}"][martfury_empty_space height="50"][vc_column_text]<img class="alignleft wp-image-1878 size-full" style="margin-bottom: 20px; margin-right: 30px;" src="https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/b10.jpg" alt="" width="170" height="170" />Today most people get on average 4 to 6 hours of exercise every day, and make sure that everything they put in their mouths is not filled with sugars or preservatives, but they pay no attention to their mental health, no vacations, not even the occasional long weekend. All of this for hopes of one day getting that big promotion.This response is important for our ability to learn from mistakes, but it also gives rise to self-criticism, because it is part of the threat-protection system. In other words, what keeps us safe can go too far, and keep us too safe. In fact, it can trigger self-censoring. Coven try is a city with a thousand years of history that has plenty to offer the visiting tourist. Located in the heart of Warwickshire. One morning, when Gregor Samsa woke from troubled dreams, he found himself transformed in his bed into a horrible vermin. He lay on his armour-like back, and if he lifted his head a little he could see his brown belly, slightly domed and divided by arches into stiff sections.
 
 The bedding was hardly able to cover it and seemed ready to slide off any moment. His many legs, pitifully thin compared with the size of the rest of him, waved about helplessly as he looked.[/vc_column_text][martfury_empty_space height="50"][vc_column_text]
 <blockquote>“When you think ‘I know’ and ‘it is,’ you have the illusion of knowing, the illusion of certainty, and then you’re mindless” <cite>Jelly Cristiana</cite></blockquote>
@@ -17427,7 +17427,7 @@ The bedding was hardly able to cover it and seemed ready to slide off any moment
 		<guid isPermaLink="false">http://wptest.io/demo/?p=1005</guid>
 		<description></description>
 		<content:encoded><![CDATA[[vc_row][vc_column width="1/12"][/vc_column][vc_column width="10/12"][vc_custom_heading text="On the off chance that you have an escalated stop, mull over a short
-taking a gander at outing. This especially is shrewd in urban areas with brilliant open transportation decisions." font_container="tag:h3|font_size:24|text_align:left" use_theme_fonts="yes" el_class="semibold" css=".vc_custom_1517559466682{margin-top: 0px !important;margin-bottom: 0px !important;}"][martfury_empty_space height="50"][vc_column_text]<img class="alignleft wp-image-1878 size-full" style="margin-bottom: 20px; margin-right: 30px;" src="https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/b10.jpg" alt="" width="170" height="170" />Today most people get on average 4 to 6 hours of exercise every day, and make sure that everything they put in their mouths is not filled with sugars or preservatives, but they pay no attention to their mental health, no vacations, not even the occasional long weekend. All of this for hopes of one day getting that big promotion.This response is important for our ability to learn from mistakes, but it also gives rise to self-criticism, because it is part of the threat-protection system. In other words, what keeps us safe can go too far, and keep us too safe. In fact, it can trigger self-censoring. Coven try is a city with a thousand years of history that has plenty to offer the visiting tourist. Located in the heart of Warwickshire. One morning, when Gregor Samsa woke from troubled dreams, he found himself transformed in his bed into a horrible vermin. He lay on his armour-like back, and if he lifted his head a little he could see his brown belly, slightly domed and divided by arches into stiff sections.
+taking a gander at outing. This especially is shrewd in urban areas with brilliant open transportation decisions." font_container="tag:h3|font_size:24|text_align:left" use_theme_fonts="yes" el_class="semibold" css=".vc_custom_1517559466682{margin-top: 0px !important;margin-bottom: 0px !important;}"][martfury_empty_space height="50"][vc_column_text]<img class="alignleft wp-image-1878 size-full" style="margin-bottom: 20px; margin-right: 30px;" src="https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/b10.jpg" alt="" width="170" height="170" />Today most people get on average 4 to 6 hours of exercise every day, and make sure that everything they put in their mouths is not filled with sugars or preservatives, but they pay no attention to their mental health, no vacations, not even the occasional long weekend. All of this for hopes of one day getting that big promotion.This response is important for our ability to learn from mistakes, but it also gives rise to self-criticism, because it is part of the threat-protection system. In other words, what keeps us safe can go too far, and keep us too safe. In fact, it can trigger self-censoring. Coven try is a city with a thousand years of history that has plenty to offer the visiting tourist. Located in the heart of Warwickshire. One morning, when Gregor Samsa woke from troubled dreams, he found himself transformed in his bed into a horrible vermin. He lay on his armour-like back, and if he lifted his head a little he could see his brown belly, slightly domed and divided by arches into stiff sections.
 
 The bedding was hardly able to cover it and seemed ready to slide off any moment. His many legs, pitifully thin compared with the size of the rest of him, waved about helplessly as he looked.[/vc_column_text][martfury_empty_space height="50"][vc_column_text]
 <blockquote>“When you think ‘I know’ and ‘it is,’ you have the illusion of knowing, the illusion of certainty, and then you’re mindless” <cite>Jelly Cristiana</cite></blockquote>
@@ -17578,7 +17578,7 @@ The bedding was hardly able to cover it and seemed ready to slide off any moment
 		<guid isPermaLink="false">http://demo.themealien.com/zamad/?p=1874</guid>
 		<description></description>
 		<content:encoded><![CDATA[[vc_row][vc_column width="1/12"][/vc_column][vc_column width="10/12"][vc_custom_heading text="On the off chance that you have an escalated stop, mull over a short
-taking a gander at outing. This especially is shrewd in urban areas with brilliant open transportation decisions." font_container="tag:h3|font_size:24|text_align:left" use_theme_fonts="yes" el_class="semibold" css=".vc_custom_1517559466682{margin-top: 0px !important;margin-bottom: 0px !important;}"][martfury_empty_space height="50"][vc_column_text]<img class="alignleft wp-image-1878 size-full" style="margin-bottom: 20px; margin-right: 30px;" src="https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/b10.jpg" alt="" width="170" height="170" />Today most people get on average 4 to 6 hours of exercise every day, and make sure that everything they put in their mouths is not filled with sugars or preservatives, but they pay no attention to their mental health, no vacations, not even the occasional long weekend. All of this for hopes of one day getting that big promotion.This response is important for our ability to learn from mistakes, but it also gives rise to self-criticism, because it is part of the threat-protection system. In other words, what keeps us safe can go too far, and keep us too safe. In fact, it can trigger self-censoring. Coven try is a city with a thousand years of history that has plenty to offer the visiting tourist. Located in the heart of Warwickshire. One morning, when Gregor Samsa woke from troubled dreams, he found himself transformed in his bed into a horrible vermin. He lay on his armour-like back, and if he lifted his head a little he could see his brown belly, slightly domed and divided by arches into stiff sections.
+taking a gander at outing. This especially is shrewd in urban areas with brilliant open transportation decisions." font_container="tag:h3|font_size:24|text_align:left" use_theme_fonts="yes" el_class="semibold" css=".vc_custom_1517559466682{margin-top: 0px !important;margin-bottom: 0px !important;}"][martfury_empty_space height="50"][vc_column_text]<img class="alignleft wp-image-1878 size-full" style="margin-bottom: 20px; margin-right: 30px;" src="https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/b10.jpg" alt="" width="170" height="170" />Today most people get on average 4 to 6 hours of exercise every day, and make sure that everything they put in their mouths is not filled with sugars or preservatives, but they pay no attention to their mental health, no vacations, not even the occasional long weekend. All of this for hopes of one day getting that big promotion.This response is important for our ability to learn from mistakes, but it also gives rise to self-criticism, because it is part of the threat-protection system. In other words, what keeps us safe can go too far, and keep us too safe. In fact, it can trigger self-censoring. Coven try is a city with a thousand years of history that has plenty to offer the visiting tourist. Located in the heart of Warwickshire. One morning, when Gregor Samsa woke from troubled dreams, he found himself transformed in his bed into a horrible vermin. He lay on his armour-like back, and if he lifted his head a little he could see his brown belly, slightly domed and divided by arches into stiff sections.
 
 The bedding was hardly able to cover it and seemed ready to slide off any moment. His many legs, pitifully thin compared with the size of the rest of him, waved about helplessly as he looked.[/vc_column_text][martfury_empty_space height="50"][vc_column_text]
 <blockquote>“When you think ‘I know’ and ‘it is,’ you have the illusion of knowing, the illusion of certainty, and then you’re mindless” <cite>Jelly Cristiana</cite></blockquote>
@@ -17698,7 +17698,7 @@ The bedding was hardly able to cover it and seemed ready to slide off any moment
 		<guid isPermaLink="false">http://demo2.drfuri.com/martfury/?p=1908</guid>
 		<description></description>
 		<content:encoded><![CDATA[<p>[vc_row][vc_column][vc_custom_heading text="On the off chance that you have an escalated stop, mull over a short<br />
-taking a gander at outing. This especially is shrewd in urban areas with brilliant open transportation decisions." font_container="tag:h3|font_size:24|text_align:left" use_theme_fonts="yes" el_class="semibold" css=".vc_custom_1517559511554{margin-top: 0px !important;margin-bottom: 0px !important;}"][martfury_empty_space height="50"][vc_column_text]<img class="alignleft wp-image-1878 size-full" style="margin-bottom: 20px; margin-right: 30px;" src="https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/b10.jpg" alt="" width="170" height="170" />Today most people get on average 4 to 6 hours of exercise every day, and make sure that everything they put in their mouths is not filled with sugars or preservatives, but they pay no attention to their mental health, no vacations, not even the occasional long weekend. All of this for hopes of one day getting that big promotion.This response is important for our ability to learn from mistakes, but it also gives rise to self-criticism, because it is part of the threat-protection system. In other words, what keeps us safe can go too far, and keep us too safe. In fact, it can trigger self-censoring. Coven try is a city with a thousand years of history that has plenty to offer the visiting tourist. Located in the heart of Warwickshire. One morning, when Gregor Samsa woke from troubled dreams, he found himself transformed in his bed into a horrible vermin. He lay on his armour-like back, and if he lifted his head a little he could see his brown belly, slightly domed and divided by arches into stiff sections.</p>
+taking a gander at outing. This especially is shrewd in urban areas with brilliant open transportation decisions." font_container="tag:h3|font_size:24|text_align:left" use_theme_fonts="yes" el_class="semibold" css=".vc_custom_1517559511554{margin-top: 0px !important;margin-bottom: 0px !important;}"][martfury_empty_space height="50"][vc_column_text]<img class="alignleft wp-image-1878 size-full" style="margin-bottom: 20px; margin-right: 30px;" src="https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/b10.jpg" alt="" width="170" height="170" />Today most people get on average 4 to 6 hours of exercise every day, and make sure that everything they put in their mouths is not filled with sugars or preservatives, but they pay no attention to their mental health, no vacations, not even the occasional long weekend. All of this for hopes of one day getting that big promotion.This response is important for our ability to learn from mistakes, but it also gives rise to self-criticism, because it is part of the threat-protection system. In other words, what keeps us safe can go too far, and keep us too safe. In fact, it can trigger self-censoring. Coven try is a city with a thousand years of history that has plenty to offer the visiting tourist. Located in the heart of Warwickshire. One morning, when Gregor Samsa woke from troubled dreams, he found himself transformed in his bed into a horrible vermin. He lay on his armour-like back, and if he lifted his head a little he could see his brown belly, slightly domed and divided by arches into stiff sections.</p>
 <p>The bedding was hardly able to cover it and seemed ready to slide off any moment. His many legs, pitifully thin compared with the size of the rest of him, waved about helplessly as he looked.[/vc_column_text][martfury_empty_space height="50"][vc_column_text]</p>
 <blockquote><p>“When you think ‘I know’ and ‘it is,’ you have the illusion of knowing, the illusion of certainty, and then you’re mindless” <cite>Jelly Cristiana</cite></p></blockquote>
 <p>[/vc_column_text][martfury_empty_space height="50"][vc_column_text]That immediately brought to mind one of my fondest memories, involving my daughter when she was just a toddler of one: taking her with me on the short walk to check the mail. I live in a small enclave of homes in which all the mailboxes are together in a central location, less than a minute’s walk from my front door[/vc_column_text][/vc_column][/vc_row][vc_row][vc_column][martfury_empty_space height="50"][vc_custom_heading text="Defaulting to Mindfulness: The Third Person Effect" font_container="tag:h3|font_size:20|text_align:left" use_theme_fonts="yes" el_class="semibold" css=".vc_custom_1517559518592{margin-top: 0px !important;margin-bottom: 0px !important;}"][martfury_empty_space height="30"][vc_column_text]Cray post-ironic plaid, Helvetica keffiyeh tousled Carles banjo before they sold out blog photo booth Marfa semiotics Truffaut. Mustache Schlitz next level blog Williamsburg, deep v typewriter tote bag Banksy +1 literally.[/vc_column_text][martfury_empty_space height="30"][vc_column_text css=".vc_custom_1513586422875{padding-left: 20px !important;}"]</p>
@@ -17821,7 +17821,7 @@ taking a gander at outing. This especially is shrewd in urban areas with brillia
 		<guid isPermaLink="false">http://demo2.drfuri.com/martfury/?p=1909</guid>
 		<description></description>
 		<content:encoded><![CDATA[[vc_row][vc_column width="1/12"][/vc_column][vc_column width="10/12"][vc_custom_heading text="On the off chance that you have an escalated stop, mull over a short
-taking a gander at outing. This especially is shrewd in urban areas with brilliant open transportation decisions." font_container="tag:h2|font_size:24|text_align:left" use_theme_fonts="yes" el_class="semibold" css=".vc_custom_1513586222492{margin-top: 0px !important;margin-bottom: 0px !important;}"][martfury_empty_space height="50"][vc_column_text]<img class="alignleft wp-image-1878 size-full" style="margin-bottom: 20px; margin-right: 30px;" src="https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/b10.jpg" alt="" width="170" height="170" />Today most people get on average 4 to 6 hours of exercise every day, and make sure that everything they put in their mouths is not filled with sugars or preservatives, but they pay no attention to their mental health, no vacations, not even the occasional long weekend. All of this for hopes of one day getting that big promotion.This response is important for our ability to learn from mistakes, but it also gives rise to self-criticism, because it is part of the threat-protection system. In other words, what keeps us safe can go too far, and keep us too safe. In fact, it can trigger self-censoring. Coven try is a city with a thousand years of history that has plenty to offer the visiting tourist. Located in the heart of Warwickshire. One morning, when Gregor Samsa woke from troubled dreams, he found himself transformed in his bed into a horrible vermin. He lay on his armour-like back, and if he lifted his head a little he could see his brown belly, slightly domed and divided by arches into stiff sections.
+taking a gander at outing. This especially is shrewd in urban areas with brilliant open transportation decisions." font_container="tag:h2|font_size:24|text_align:left" use_theme_fonts="yes" el_class="semibold" css=".vc_custom_1513586222492{margin-top: 0px !important;margin-bottom: 0px !important;}"][martfury_empty_space height="50"][vc_column_text]<img class="alignleft wp-image-1878 size-full" style="margin-bottom: 20px; margin-right: 30px;" src="https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/b10.jpg" alt="" width="170" height="170" />Today most people get on average 4 to 6 hours of exercise every day, and make sure that everything they put in their mouths is not filled with sugars or preservatives, but they pay no attention to their mental health, no vacations, not even the occasional long weekend. All of this for hopes of one day getting that big promotion.This response is important for our ability to learn from mistakes, but it also gives rise to self-criticism, because it is part of the threat-protection system. In other words, what keeps us safe can go too far, and keep us too safe. In fact, it can trigger self-censoring. Coven try is a city with a thousand years of history that has plenty to offer the visiting tourist. Located in the heart of Warwickshire. One morning, when Gregor Samsa woke from troubled dreams, he found himself transformed in his bed into a horrible vermin. He lay on his armour-like back, and if he lifted his head a little he could see his brown belly, slightly domed and divided by arches into stiff sections.
 
 The bedding was hardly able to cover it and seemed ready to slide off any moment. His many legs, pitifully thin compared with the size of the rest of him, waved about helplessly as he looked.[/vc_column_text][martfury_empty_space height="50"][vc_column_text]
 <blockquote>“When you think ‘I know’ and ‘it is,’ you have the illusion of knowing, the illusion of certainty, and then you’re mindless” <cite>Jelly Cristiana</cite></blockquote>
@@ -22964,7 +22964,7 @@ If you’ve taken the phone for a plunge in the bath, you’ll need to dry the c
 		<guid isPermaLink="false">http://wpthemetestdata.wordpress.com/2007/09/04/comment-test/</guid>
 		<description></description>
 		<content:encoded><![CDATA[[vc_row][vc_column width="1/12"][/vc_column][vc_column width="10/12"][vc_custom_heading text="On the off chance that you have an escalated stop, mull over a short
-taking a gander at outing. This especially is shrewd in urban areas with brilliant open transportation decisions." font_container="tag:h3|font_size:24|text_align:left" use_theme_fonts="yes" el_class="semibold" css=".vc_custom_1517559466682{margin-top: 0px !important;margin-bottom: 0px !important;}"][martfury_empty_space height="50"][vc_column_text]<img class="alignleft wp-image-1878 size-full" style="margin-bottom: 20px; margin-right: 30px;" src="https://drfuri-demo-images.s3-us-west-1.amazonaws.com/martfury/market_1/images/b10.jpg" alt="" width="170" height="170" />Today most people get on average 4 to 6 hours of exercise every day, and make sure that everything they put in their mouths is not filled with sugars or preservatives, but they pay no attention to their mental health, no vacations, not even the occasional long weekend. All of this for hopes of one day getting that big promotion.This response is important for our ability to learn from mistakes, but it also gives rise to self-criticism, because it is part of the threat-protection system. In other words, what keeps us safe can go too far, and keep us too safe. In fact, it can trigger self-censoring. Coven try is a city with a thousand years of history that has plenty to offer the visiting tourist. Located in the heart of Warwickshire. One morning, when Gregor Samsa woke from troubled dreams, he found himself transformed in his bed into a horrible vermin. He lay on his armour-like back, and if he lifted his head a little he could see his brown belly, slightly domed and divided by arches into stiff sections.
+taking a gander at outing. This especially is shrewd in urban areas with brilliant open transportation decisions." font_container="tag:h3|font_size:24|text_align:left" use_theme_fonts="yes" el_class="semibold" css=".vc_custom_1517559466682{margin-top: 0px !important;margin-bottom: 0px !important;}"][martfury_empty_space height="50"][vc_column_text]<img class="alignleft wp-image-1878 size-full" style="margin-bottom: 20px; margin-right: 30px;" src="https://raw.githubusercontent.com/wpfuri/martfury/main/market_1/images/b10.jpg" alt="" width="170" height="170" />Today most people get on average 4 to 6 hours of exercise every day, and make sure that everything they put in their mouths is not filled with sugars or preservatives, but they pay no attention to their mental health, no vacations, not even the occasional long weekend. All of this for hopes of one day getting that big promotion.This response is important for our ability to learn from mistakes, but it also gives rise to self-criticism, because it is part of the threat-protection system. In other words, what keeps us safe can go too far, and keep us too safe. In fact, it can trigger self-censoring. Coven try is a city with a thousand years of history that has plenty to offer the visiting tourist. Located in the heart of Warwickshire. One morning, when Gregor Samsa woke from troubled dreams, he found himself transformed in his bed into a horrible vermin. He lay on his armour-like back, and if he lifted his head a little he could see his brown belly, slightly domed and divided by arches into stiff sections.
 
 The bedding was hardly able to cover it and seemed ready to slide off any moment. His many legs, pitifully thin compared with the size of the rest of him, waved about helplessly as he looked.[/vc_column_text][martfury_empty_space height="50"][vc_column_text]
 <blockquote>“When you think ‘I know’ and ‘it is,’ you have the illusion of knowing, the illusion of certainty, and then you’re mindless” <cite>Jelly Cristiana</cite></blockquote>
